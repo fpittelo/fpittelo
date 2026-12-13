@@ -1,6 +1,6 @@
 # Frederic Pitteloud — @fpittelo
 
-Hi, I'm **Frederic Pitteloud** ([@fpittelo](https://github.com/fpittelo)) — my portfolio spans AI governance & tooling, health & coaching, trading, Swiss AI, infrastructure as code, and web, built around the HOME AI ecosystem.
+Hi, I'm **Frederic Pitteloud** ([@fpittelo](https://github.com/fpittelo)) — my portfolio spans AI governance & tooling, health & coaching, personal finance, trading, Swiss AI, infrastructure as code, and web, built around the HOME AI ecosystem.
 
 ## Portfolio map
 
@@ -16,6 +16,10 @@ flowchart TD
     subgraph Health["Health & Coaching"]
         coach["coach — Coach MCP server"]
         coachweb["coach-web — Streamlit coaching dashboard"]
+    end
+
+    subgraph Finance["Personal Finance"]
+        pilotagefin["pilotage-fin — Swiss household financial cockpit & AI co-pilot"]
     end
 
     subgraph Trading["Trading"]
@@ -40,7 +44,7 @@ flowchart TD
         az104["az-104 — Azure Administrator study repo (archived)"]
     end
 
-    fpittelo --> Governance & Health & Trading & SwissAI & IaC & Web & Archived
+    fpittelo --> Governance & Health & Finance & Trading & SwissAI & IaC & Web & Archived
 ```
 
 ## Projects
@@ -54,6 +58,10 @@ flowchart TD
 
 - [coach](https://github.com/fpittelo/coach) — Coach MCP server: endurance-coaching backend for Intervals.icu analytics and structured training plans.
 - [coach-web](https://github.com/fpittelo/coach-web) — Streamlit web app for the interactive Intervals.icu endurance coaching dashboard and weekly training plan visualization — Python-native frontend for the Coach MCP server.
+
+### Personal Finance
+
+- [pilotage-fin](https://github.com/fpittelo/pilotage-fin) — Swiss household financial steering cockpit (mortgage affordability, tax & pension pillars, retirement runway) with an OpenRouter-powered AI co-pilot, engineered local-first and nLPD-aligned on Google Cloud Run (Zürich).
 
 ### Trading
 
